@@ -1,6 +1,6 @@
-Willkommen bei der pk-one - pvclan Schnitstelle
+Willkommen bei der pk-one - pvclan Schnittstelle
 
-Neben dem Schema das die Schnitstelle normiert ligt eine Klasse Bei die JSON nach XML wandelt um es der Validierung durch einen Schemavalidator zu zuführen.
+Neben dem Schema das die Schnittstelle normiert liegt eine Klasse Bei die JSON nach XML wandelt um es der Validierung durch einen Schemavalidator zu zuführen.
 
 Die Methode parse der Klasse JSON2SAX übernimmt das parsen des JSON und erzeugt eine SAX-Event-Folge Benutzt kann sie folgendermassen werden
 
